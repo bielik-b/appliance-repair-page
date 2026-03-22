@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Appliance Repair | Fast Service in USA</title>
+    <!-- Підключення Tailwind CSS для швидкого та красивого стилізації -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Підключення іконок Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <style>
+        /* Додаткові базові стилі для плавного переходу */
+        .input-error {
+            border-color: #ef4444 !important; /* Червоний бордер при помилці */
+        }
+        .error-text {
+            display: none;
+            color: #ef4444;
+            font-size: 0.875rem;
+            margin-top: 0.25rem;
+        }
+        .error-visible {
+            display: block;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800 bg-gray-50 flex flex-col min-h-screen">
+
+    <!-- Шапка з навігацією -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2 text-2xl font-bold text-blue-700">
+                <i class="ph ph-wrench text-3xl"></i>
+                <span>ProRepair USA</span>
+            </div>
+            <nav class="hidden md:flex space-x-8 font-medium text-gray-600">
+                <a href="#services" class="hover:text-blue-600 transition-colors">Services</a>
+                <a href="#about" class="hover:text-blue-600 transition-colors">Why Us</a>
+                <a href="#booking" class="hover:text-blue-600 transition-colors">Book Online</a>
+            </nav>
+            <a href="#booking" class="hidden md:block bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-lg font-semibold transition-colors">
+                Get a Quote
+            </a>
+            <!-- Мобільне меню (кнопка) -->
+            <button class="md:hidden text-gray-600 text-2xl">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Головна секція (Hero) -->
+    <section class="relative bg-blue-700 text-white pt-20 pb-24 px-4 overflow-hidden">
+        <div class="absolute inset-0 opacity-20">
+            <!-- Фоновий патерн або зображення -->
+            <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&q=80&w=2000" alt="Appliance Repair" class="w-full h-full object-cover" onerror="this.style.display='none'">
+        </div>
+        <div class="container mx-auto relative z-10 text-center max-w-3xl">
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-6">
+                Fast & Reliable Appliance Repair in the US
+            </h1>
+            <p class="text-lg md:text-xl text-blue-100 mb-10">
+                Same-day service for all major brands. Don't let a broken appliance ruin your day. Our certified technicians are ready to help.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#booking" class="bg-orange-500 hover:bg-orange-600 text-white text-lg font-bold py-3 px-8 rounded-lg shadow-lg transition-transform transform hover:-translate-y-1">
+                    Book a Repair Now
+                </a>
+                <a href="tel:+18005550199" class="bg-white hover:bg-gray-100 text-blue-700 text-lg font-bold py-3 px-8 rounded-lg shadow-lg transition-transform transform hover:-translate-y-1 flex items-center justify-center gap-2">
+                    <i class="ph ph-phone"></i> (800) 555-0199
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секція переваг (Why Us) -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">
+                        <i class="ph ph-clock"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Same-Day Service</h3>
+                    <p class="text-gray-600">We understand the urgency. Most repairs are completed the same day you call.</p>
+                </div>
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">
+                        <i class="ph ph-medal"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Certified Techs</h3>
+                    <p class="text-gray-600">Our technicians are factory-trained and highly experienced with all top brands.</p>
+                </div>
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">
+                        <i class="ph ph-shield-check"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">90-Day Warranty</h3>
+                    <p class="text-gray-600">Peace of mind guaranteed. We stand behind our work with a 90-day parts and labor warranty.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секція послуг -->
+    <section id="services" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Our Repair Services</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">We repair all major household appliances, extending their lifespan and saving you money on replacements.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Послуга 1 -->
+                <div class="bg-white rounded-xl shadow-md p-8 hover:shadow-xl transition-shadow border-t-4 border-blue-500">
+                    <i class="ph ph-snowflake text-4xl text-blue-500 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-3">Refrigerator Repair</h3>
+                    <p class="text-gray-600">Not cooling? Leaking water? Making strange noises? We fix compressors, thermostats, and more.</p>
+                </div>
+                
+                <!-- Послуга 2 -->
+                <div class="bg-white rounded-xl shadow-md p-8 hover:shadow-xl transition-shadow border-t-4 border-blue-500">
+                    <i class="ph ph-washing-machine text-4xl text-blue-500 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-3">Washer Repair</h3>
+                    <p class="text-gray-600">Won't drain or spin? Door won't unlock? We resolve electronic and mechanical washing machine issues.</p>
+                </div>
+                
+                <!-- Послуга 3 -->
+                <div class="bg-white rounded-xl shadow-md p-8 hover:shadow-xl transition-shadow border-t-4 border-blue-500">
+                    <i class="ph ph-fire text-4xl text-blue-500 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-3">Oven & Stove Repair</h3>
+                    <p class="text-gray-600">Burners not lighting? Oven not heating to temperature? We handle both gas and electric ranges safely.</p>
+                </div>
+                
+                <!-- Послуга 4 -->
+                <div class="bg-white rounded-xl shadow-md p-8 hover:shadow-xl transition-shadow border-t-4 border-blue-500">
+                    <i class="ph ph-drop text-4xl text-blue-500 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-3">Dishwasher Repair</h3>
+                    <p class="text-gray-600">Dishes coming out dirty? Water pooling at the bottom? We clean pumps and fix control boards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секція форми запису -->
+    <section id="booking" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto bg-blue-50 rounded-2xl shadow-lg overflow-hidden flex flex-col md:flex-row">
+                <!-- Інфо блок біля форми -->
+                <div class="bg-blue-600 text-white p-10 md:w-2/5 flex flex-col justify-center">
+                    <h2 class="text-3xl font-bold mb-4">Request Service</h2>
+                    <p class="mb-8 text-blue-100">Fill out the form and our dispatcher will contact you within 15 minutes to confirm your appointment.</p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-3">
+                            <i class="ph ph-phone-call text-2xl"></i>
+                            <span>(800) 555-0199</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="ph ph-envelope text-2xl"></i>
+                            <span>service@prorepairusa.com</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="ph ph-map-pin text-2xl"></i>
+                            <span>Available Nationwide</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Сама форма -->
+                <div class="p-10 md:w-3/5 bg-white">
+                    <form id="bookingForm" class="space-y-6" novalidate>
+                        
+                        <!-- Поле Ім'я -->
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Full Name *</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" 
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition-colors">
+                            <span id="nameError" class="error-text">Please enter your full name.</span>
+                        </div>
+
+                        <!-- Поле Телефон -->
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Phone Number (US) *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="(123) 456-7890" 
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition-colors">
+                            <span id="phoneError" class="error-text">Please enter a valid 10-digit US phone number.</span>
+                        </div>
+
+                        <!-- Поле Вибір техніки (Додатково для зручності) -->
+                        <div>
+                            <label for="appliance" class="block text-sm font-medium text-gray-700 mb-1">Appliance Type</label>
+                            <select id="appliance" name="appliance" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none bg-white">
+                                <option value="refrigerator">Refrigerator</option>
+                                <option value="washer">Washer</option>
+                                <option value="dryer">Dryer</option>
+                                <option value="oven">Oven / Stove</option>
+                                <option value="dishwasher">Dishwasher</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <!-- Поле Опис проблеми -->
+                        <div>
+                            <label for="problem" class="block text-sm font-medium text-gray-700 mb-1">Describe the Problem *</label>
+                            <textarea id="problem" name="problem" rows="4" placeholder="Briefly describe what is wrong with the appliance..." 
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition-colors resize-none"></textarea>
+                            <span id="problemError" class="error-text">Please describe the issue.</span>
+                        </div>
+
+                        <!-- Кнопка відправки -->
+                        <button type="submit" class="w-full bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-4 rounded-lg transition-colors shadow-md">
+                            Submit Request
+                        </button>
+
+                        <!-- Повідомлення про успіх -->
+                        <div id="successMessage" class="hidden mt-4 p-4 bg-green-50 text-green-700 rounded-lg border border-green-200 text-center">
+                            <p class="font-bold flex items-center justify-center gap-2">
+                                <i class="ph ph-check-circle text-xl"></i> Request Sent Successfully!
+                            </p>
+                            <p class="text-sm mt-1">Our team will call you shortly to schedule your repair.</p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="bg-gray-900 text-gray-300 py-12 mt-auto">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+                <div class="flex items-center gap-2 text-2xl font-bold text-white mb-4">
+                    <i class="ph ph-wrench text-blue-500"></i>
+                    <span>ProRepair USA</span>
+                </div>
+                <p class="text-sm text-gray-400">Your trusted partner for fast, affordable, and reliable appliance repairs across the United States.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4 uppercase tracking-wider text-sm">Quick Links</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#services" class="hover:text-blue-400 transition-colors">Our Services</a></li>
+                    <li><a href="#about" class="hover:text-blue-400 transition-colors">Why Choose Us</a></li>
+                    <li><a href="#booking" class="hover:text-blue-400 transition-colors">Book an Appointment</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4 uppercase tracking-wider text-sm">Contact</h4>
+                <p class="text-sm mb-2"><i class="ph ph-phone mr-2"></i> (800) 555-0199</p>
+                <p class="text-sm mb-2"><i class="ph ph-envelope mr-2"></i> info@prorepairusa.com</p>
+                <p class="text-sm"><i class="ph ph-clock mr-2"></i> Mon-Sat: 8:00 AM - 8:00 PM</p>
+            </div>
+        </div>
+        <div class="container mx-auto px-4 mt-8 pt-8 border-t border-gray-800 text-sm text-center text-gray-500">
+            &copy; 2026 Pro Appliance Repair USA. All rights reserved. 
+        </div>
+    </footer>
+
+    <!-- JavaScript для логіки та валідації -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('bookingForm');
+            
+            // Допоміжна функція для управління помилками
+            const setError = (inputId, errorId, show) => {
+                const inputElement = document.getElementById(inputId);
+                const errorElement = document.getElementById(errorId);
+                
+                if (show) {
+                    inputElement.classList.add('input-error');
+                    errorElement.classList.add('error-visible');
+                } else {
+                    inputElement.classList.remove('input-error');
+                    errorElement.classList.remove('error-visible');
+                }
+            };
+
+            // Автоформатування номера телефону під час вводу (US format: (XXX) XXX-XXXX)
+            const phoneInput = document.getElementById('phone');
+            phoneInput.addEventListener('input', function (e) {
+                let x = e.target.value.replace(/\D/g, '').match(/(\d{0,3})(\d{0,3})(\d{0,4})/);
+                e.target.value = !x[2] ? x[1] : '(' + x[1] + ') ' + x[2] + (x[3] ? '-' + x[3] : '');
+            });
+
+            form.addEventListener('submit', function(e) {
+                e.preventDefault(); // Запобігаємо перезавантаженню сторінки
+                
+                let isValid = true;
+                
+                // 1. Валідація імені
+                const nameInput = document.getElementById('name').value.trim();
+                if (nameInput.length < 2) {
+                    setError('name', 'nameError', true);
+                    isValid = false;
+                } else {
+                    setError('name', 'nameError', false);
+                }
+
+                // 2. Валідація телефону (США: рівно 10 цифр)
+                const phoneValue = document.getElementById('phone').value;
+                const digitsOnly = phoneValue.replace(/\D/g, ''); // Залишаємо тільки цифри
+                if (digitsOnly.length !== 10) {
+                    setError('phone', 'phoneError', true);
+                    isValid = false;
+                } else {
+                    setError('phone', 'phoneError', false);
+                }
+
+                // 3. Валідація опису проблеми
+                const problemInput = document.getElementById('problem').value.trim();
+                if (problemInput.length < 5) {
+                    setError('problem', 'problemError', true);
+                    isValid = false;
+                } else {
+                    setError('problem', 'problemError', false);
+                }
+
+                // Якщо всі поля валідні
+                if (isValid) {
+                    const successMessage = document.getElementById('successMessage');
+                    const submitBtn = form.querySelector('button[type="submit"]');
+                    
+                    // Імітація завантаження
+                    submitBtn.disabled = true;
+                    submitBtn.innerHTML = '<i class="ph ph-spinner animate-spin mr-2"></i> Sending...';
+                    submitBtn.classList.add('opacity-75', 'cursor-not-allowed');
+
+                    // Імітація запиту на сервер (затримка 1.5 сек)
+                    setTimeout(() => {
+                        form.reset(); // Очищуємо форму
+                        submitBtn.disabled = false;
+                        submitBtn.innerHTML = 'Submit Request';
+                        submitBtn.classList.remove('opacity-75', 'cursor-not-allowed');
+                        
+                        // Показуємо повідомлення про успіх
+                        successMessage.classList.remove('hidden');
+                        
+                        // Ховаємо повідомлення через 5 секунд
+                        setTimeout(() => {
+                            successMessage.classList.add('hidden');
+                        }, 5000);
+                        
+                    }, 1500);
+                }
+            });
+        });
+    </script>
+</body>
+</html>
